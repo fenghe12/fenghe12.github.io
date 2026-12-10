@@ -107,9 +107,32 @@ redirect_from:
       <p>We have built a counterfactual whole-body human-object interaction (HOI) video synthesis preview suite that generates high-resolution (1344&times;768, 24 fps, 124-frame), camera-locked RGB videos in which both object trajectories and human bracing postures respond consistently to physical property changes. Conditioned on four disentangled inputs (empty scene, subject and action goal, object/tool reference, and explicit physical parameters such as mass and contact friction), the framework supports orthogonal counterfactual synthesis across tabletop, floor, wheeled, articulated, and cross-height actions, 360&deg; fixed-camera viewpoints, and whole-body motion retargeting onto the Unitree G1 platform. Next, we plan to expand the counterfactual task coverage and multi-view benchmark suite, release the standardized dataset and evaluation protocol alongside the upcoming paper, and extend physically consistent HOI synthesis toward downstream embodied policy learning and humanoid validation.</p>
       <p class="publication-links"><a href="https://fenghe12.github.io/PhysCF-HOI/">Project Preview</a></p>
     </div>
-    <a class="publication-figure" href="{{ '/images/publications/physcf-hoi.webp' | relative_url }}">
-      <img src="{{ '/images/publications/physcf-hoi.webp' | relative_url }}" width="2400" height="400" alt="PhysCF-HOI counterfactual physical whole-body HOI preview across friction variations, heavy lifting, and Unitree G1 retargeting" loading="lazy" decoding="async">
-    </a>
+    <div class="publication-video-grid">
+      <figure class="publication-video-item">
+        <video autoplay loop muted playsinline controls preload="metadata" poster="{{ '/assets/videos/physcf-hoi/cf_dim1_acrylic_low_mu.jpg' | relative_url }}">
+          <source src="{{ '/assets/videos/physcf-hoi/cf_dim1_acrylic_low_mu.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>Low-Friction Slide (0.35 kg, &mu;=0.028 &rarr; 0.49 m)</figcaption>
+      </figure>
+      <figure class="publication-video-item">
+        <video autoplay loop muted playsinline controls preload="metadata" poster="{{ '/assets/videos/physcf-hoi/cf_dim1_concrete_high_mu.jpg' | relative_url }}">
+          <source src="{{ '/assets/videos/physcf-hoi/cf_dim1_concrete_high_mu.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>High-Friction Halt (3.20 kg, &mu;=0.720 &rarr; 0.15 m)</figcaption>
+      </figure>
+      <figure class="publication-video-item">
+        <video autoplay loop muted playsinline controls preload="metadata" poster="{{ '/assets/videos/physcf-hoi/v5_lift_heavy_10kg.jpg' | relative_url }}">
+          <source src="{{ '/assets/videos/physcf-hoi/v5_lift_heavy_10kg.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>Load-Adaptive Lifting (10 kg Squat-to-Table)</figcaption>
+      </figure>
+      <figure class="publication-video-item">
+        <video autoplay loop muted playsinline controls preload="metadata" poster="{{ '/assets/videos/physcf-hoi/cf_dim1_acrylic_low_mu_g1.jpg' | relative_url }}">
+          <source src="{{ '/assets/videos/physcf-hoi/cf_dim1_acrylic_low_mu_g1.mp4' | relative_url }}" type="video/mp4">
+        </video>
+        <figcaption>Retargeted onto Unitree G1</figcaption>
+      </figure>
+    </div>
   </article>
   <article class="publication-entry publication-entry--overview" id="tooneval">
     <div>
