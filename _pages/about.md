@@ -96,8 +96,6 @@ redirect_from:
   </article>
 </div>
 
-<span class='anchor' id='current-research'></span>
-
 #### Current Research
 
 <div class="publication-list" markdown="0">
