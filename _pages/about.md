@@ -27,6 +27,7 @@ redirect_from:
 <a href='https://scholar.google.com/citations?user=_Xik6HkAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
 
 # 🔥 News
+- *2026.12*: &nbsp;🚀 Released a project preview for our ongoing counterfactual physical whole-body HOI video generation work ([PhysCF-HOI](https://fenghe12.github.io/PhysCF-HOI/), tentative title) with Unitree G1 motion retargeting.
 - *2026.10*: &nbsp;🏅 Selected for the **National Scholarship for Doctoral Students** at Harbin Institute of Technology.
 - *2026.09*: &nbsp;🎉🎉 Our paper "DH-OmniFace" has been accepted with mandatory minor revisions by [IEEE Transactions on Multimedia](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6046). (<span style="color:red">CCF-A, First Author</span>)
 - *2026.07*: &nbsp;🎉🎉 Our paper "CogPortrait: Fine-Grained Eye-Region Control in Portrait Animation via Hierarchical Agent Planning" has been accepted by [ACM MM 2026](https://acmmm2026.org/). (<span style="color:red">CCF-A, First Author</span>)
@@ -95,9 +96,23 @@ redirect_from:
   </article>
 </div>
 
+<span class='anchor' id='current-research'></span>
+
 #### Current Research
 
 <div class="publication-list" markdown="0">
+  <article class="publication-entry publication-entry--overview" id="physcf-hoi">
+    <div>
+      <h3>PhysCF-HOI: Counterfactual Physical Whole-Body Human-Object Interaction Video Generation <small>(Tentative Title)</small></h3>
+      <p><strong>He Feng</strong> (First Author)</p>
+      <p class="publication-venue">Ongoing Research &middot; Project Preview (Tentative Title)</p>
+      <p>We have built a counterfactual whole-body human-object interaction (HOI) video synthesis preview suite that generates high-resolution (1344&times;768, 24 fps, 124-frame), camera-locked RGB videos in which both object trajectories and human bracing postures respond consistently to physical property changes. Conditioned on four disentangled inputs (empty scene, subject and action goal, object/tool reference, and explicit physical parameters such as mass and contact friction), the framework supports orthogonal counterfactual synthesis across tabletop, floor, wheeled, articulated, and cross-height actions, 360&deg; fixed-camera viewpoints, and whole-body motion retargeting onto the Unitree G1 platform. Next, we plan to expand the counterfactual task coverage and multi-view benchmark suite, release the standardized dataset and evaluation protocol alongside the upcoming paper, and extend physically consistent HOI synthesis toward downstream embodied policy learning and humanoid validation.</p>
+      <p class="publication-links"><a href="https://fenghe12.github.io/PhysCF-HOI/">Project Preview</a></p>
+    </div>
+    <a class="publication-figure" href="{{ '/images/publications/physcf-hoi.webp' | relative_url }}">
+      <img src="{{ '/images/publications/physcf-hoi.webp' | relative_url }}" width="2400" height="400" alt="PhysCF-HOI counterfactual physical whole-body HOI preview across friction variations, heavy lifting, and Unitree G1 retargeting" loading="lazy" decoding="async">
+    </a>
+  </article>
   <article class="publication-entry publication-entry--overview" id="tooneval">
     <div>
       <h3>ToonEval: A Diagnostic Benchmark for Cartoon Talking Portraits</h3>
@@ -187,4 +202,4 @@ Multi-agent course video generation pipeline supporting PPT upload or course-top
 <iframe title="Map of recent visitor locations" src="{{ '/assets/visitor-map.html' | relative_url }}" width="560" height="280" style="display: block; width: 100%; max-width: 560px; height: auto; aspect-ratio: 2 / 1; border: 0;" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox" referrerpolicy="origin"></iframe>
 <script defer src="https://events.vercount.one/js"></script>
 
-<p><small>Last updated on <time datetime="2026-11-13">November 13, 2026</time>.</small></p>
+<p><small>Last updated on <time datetime="2026-12-10">December 10, 2026</time>.</small></p>
