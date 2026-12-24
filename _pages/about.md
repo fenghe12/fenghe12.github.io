@@ -216,6 +216,11 @@ Multi-agent course video generation pipeline supporting PPT upload or course-top
 - **Research methods:** diffusion transformers, vision-language models, and benchmark design for video generation
 - **Languages:** Chinese, English
 
+# ☕ Beyond Research
+- **Reading:** History books and non-fiction.
+- **Gaming:** Story-driven sci-fi and survival classics (*Half-Life*, *Dead Space*, *Resident Evil*, *Mafia*, and *GTA* series), as well as tactical FPS games.
+- **Outdoors:** Jogging and hiking (still cannot swim at all).
+
 # Visitor Statistics
 
 <p><strong id="vercount_value_site_uv">—</strong> unique visitors · <strong id="vercount_value_site_pv">—</strong> page views</p>
