@@ -27,9 +27,9 @@ redirect_from:
 <a href='https://scholar.google.com/citations?user=_Xik6HkAAAAJ'><img src="https://img.shields.io/endpoint?url={{ url | url_encode }}&logo=Google%20Scholar&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Our paper "[DH-OmniFace](https://fenghe12.github.io/DH-OmniFace/)" has been officially accepted by [IEEE Transactions on Multimedia](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6046)! The [Hugging Face dataset repository](https://huggingface.co/datasets/jjuik2014/DH-OmniFace) is now online (will be publicly available soon). (<span style="color:red">CCF-A, First Author</span>)
 - *2026.12*: &nbsp;🚀 Released a project preview for our ongoing counterfactual physical whole-body HOI video generation work ([PhysCF-HOI](https://fenghe12.github.io/PhysCF-HOI/), tentative title) with Unitree G1 motion retargeting.
 - *2026.10*: &nbsp;🏅 Selected for the **National Scholarship for Doctoral Students** at Harbin Institute of Technology.
-- *2026.09*: &nbsp;🎉🎉 Our paper "DH-OmniFace" has been accepted with mandatory minor revisions by [IEEE Transactions on Multimedia](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6046). (<span style="color:red">CCF-A, First Author</span>)
 - *2026.07*: &nbsp;🎉🎉 Our paper "CogPortrait: Fine-Grained Eye-Region Control in Portrait Animation via Hierarchical Agent Planning" has been accepted by [ACM MM 2026](https://acmmm2026.org/). (<span style="color:red">CCF-A, First Author</span>)
 - *2026.05*: &nbsp;🎉🎉 Our paper "DiTalker: A unified DiT-based framework for high-quality and style-controllable portrait animation" was accepted by [Computer Vision and Image Understanding](https://doi.org/10.1016/j.cviu.2026.104819). (<span style="color:red">CCF-B, First Author</span>)
 - *2025.12*: &nbsp;🎉🎉 Served as an **organizer** for the ACM Multimedia Asia 2025 Grand Challenge on [Multimodal Multiethnic Talking-Head Video Generation](https://mmasia2025.org/multimodal_multiethnic).
@@ -72,10 +72,9 @@ redirect_from:
     </a>
     <div>
       <h3>DH-OmniFace: A Large-Scale and Multi-Attribute Dataset Suite for Controllable Face Video Generation</h3>
-      <p><strong>He Feng</strong> et al.</p>
-      <p class="publication-venue">IEEE Transactions on Multimedia · CCF-A</p>
-      <p>Accepted with mandatory minor revisions (AQ)</p>
-      <p class="publication-links"><a href="https://fenghe12.github.io/DH-OmniFace/">Project</a></p>
+      <p><strong>He Feng</strong>, Donglin Di, Tonghua Su, Xiu Su, Zhongjie Wang, Xiangqian Wu, Lei Fan</p>
+      <p class="publication-venue">IEEE Transactions on Multimedia, 2026 · CCF-A</p>
+      <p class="publication-links"><a href="https://fenghe12.github.io/DH-OmniFace/">Project</a><a href="https://huggingface.co/datasets/jjuik2014/DH-OmniFace">Data</a></p>
     </div>
   </article>
 </div>
