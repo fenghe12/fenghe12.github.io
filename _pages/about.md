@@ -217,9 +217,10 @@ Multi-agent course video generation pipeline supporting PPT upload or course-top
 - **Languages:** Chinese, English
 
 # ☕ Beyond Research
-- **Reading:** History books and non-fiction—especially narratives exploring major historical turning points, past civilizations, and the human stories behind them, which make a refreshing change of pace from reading papers and debugging code.
-- **Gaming:** Immersive single-player worlds and tense survival classics—from the atmospheric storytelling of *Half-Life* and the survival horror of *Dead Space* and *Resident Evil*, to the gritty crime sagas of the *Mafia* and *GTA* series—alongside fast-paced tactical FPS games (*Counter-Strike*, etc.) for teamwork and reflexes.
-- **Outdoors:** Regular jogging and mountain hiking to clear the mind and reset after long sessions in front of the screen—strictly keeping to dry land, as I still cannot swim at all.
+- **Reading:** History books, historical archives, and historical time-travel fiction (especially Ming–Qing era stories), alongside classic literature and fiction such as *A Sportsman's Sketches*, *Sherlock Holmes*, and *The Witcher*—a welcome change of perspective away from reading papers and writing code.
+- **Gaming:** Immersive single-player and classic titles across sci-fi and survival horror (*Half-Life*, *Dead Space*, *Resident Evil*, *Zombie Army*, *The House of the Dead*, and *Alien Shooter*), story-driven open worlds (*Mafia* and *GTA* series), classic action-RPGs (*Diablo* and *Mount & Blade*), fast-paced tactical FPS games (*Counter-Strike*, etc.), as well as handheld and mobile classics including the *Metal Max*, *Dragon Quest*, and *Pokémon* series.
+- **Outdoors:** Regular jogging and mountain hiking to clear the mind and recharge after long hours in front of the screen—strictly keeping to dry land, as I still cannot swim at all.
+- **Food:** Hearty Chinese comfort food—especially malatang, hot pot, rice noodles, fried rice, spicy diced chicken (*Laziji*), and chicken dumplings.
 
 # Visitor Statistics
 
