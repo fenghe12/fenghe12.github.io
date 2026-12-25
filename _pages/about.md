@@ -217,9 +217,9 @@ Multi-agent course video generation pipeline supporting PPT upload or course-top
 - **Languages:** Chinese, English
 
 # ☕ Beyond Research
-- **Reading:** History books and non-fiction.
-- **Gaming:** Story-driven sci-fi and survival classics (*Half-Life*, *Dead Space*, *Resident Evil*, *Mafia*, and *GTA* series), as well as tactical FPS games.
-- **Outdoors:** Jogging and hiking (still cannot swim at all).
+- **Reading:** History books and non-fiction—especially narratives exploring major historical turning points, past civilizations, and the human stories behind them, which make a refreshing change of pace from reading papers and debugging code.
+- **Gaming:** Immersive single-player worlds and tense survival classics—from the atmospheric storytelling of *Half-Life* and the survival horror of *Dead Space* and *Resident Evil*, to the gritty crime sagas of the *Mafia* and *GTA* series—alongside fast-paced tactical FPS games (*Counter-Strike*, etc.) for teamwork and reflexes.
+- **Outdoors:** Regular jogging and mountain hiking to clear the mind and reset after long sessions in front of the screen—strictly keeping to dry land, as I still cannot swim at all.
 
 # Visitor Statistics
 
